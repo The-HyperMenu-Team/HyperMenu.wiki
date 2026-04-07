@@ -1,4 +1,4 @@
-## ↔️ Movement
+## Movement ↔️
 
 | Cheat | Description | Type | Default|
 |------------|-------------|------|--------|
@@ -14,7 +14,7 @@
 | to Cursor | Teleport by right-clicking with your cursor. Works best with the ZoomOut cheat | Toggle | Off |
 | to Player | Teleport to a player's position by selecting them | Menu |
 
-## 👁️ ESP
+## ESP 👁️
 
 MalumMenu's ESP cheats are completely client-side, and thus undetectable by anticheat
 
@@ -55,7 +55,7 @@ MalumMenu's ESP cheats are completely client-side, and thus undetectable by anti
 | Ghosts | Changes the map so that it shows the position of every ghost (color: white) | Toggle | Off |
 | Color-based | Changes the color of map icons to the color of their players | Toggle | Off |
 
-## 🎭 Roles
+## Roles 🎭
 
 | Cheat | Description | Type | Default |
 |------------|-------------|------|----|
@@ -65,15 +65,7 @@ MalumMenu's ESP cheats are completely client-side, and thus undetectable by anti
 
 | Cheat | Description | Type | Default |
 |------------|-------------|------|----|
-| Kill Anyone | Allows you to kill anyone, regardless if they are protected, impostors, crawling in a vent, or a ghost | Toggle | Off |
-| No Kill Cooldown | Removes the cooldown period after kills, allowing you to spam-kill as much as you please | Toggle | Off |
 | Kill Reach | Allows you to kill players regardless of how far they are on the map | Toggle | Off |
-
-#### Phantom
-
-| Cheat | Description | Type | Default |
-|------------|-------------|------|----|
-| Kill While Vanished | Allows you to kill while invisible | Toggle | Off |
 
 #### Shapeshifter
 
@@ -86,7 +78,7 @@ MalumMenu's ESP cheats are completely client-side, and thus undetectable by anti
 
 | Cheat | Description | Type | Default |
 |------------|-------------|------|----|
-| Complete My Tasks | Complete all of your crewmate tasks immediatly | Button |
+| Show Tasks Menu | Show menu to complete tasks and see other players' tasks | Menu |
 
 #### Tracker
 
@@ -95,6 +87,7 @@ MalumMenu's ESP cheats are completely client-side, and thus undetectable by anti
 | Endless Tracking | Allows you to track another player forever | Toggle | Off |
 | No Track Delay | Removes the short delay between the tracked player and their icon on your tracker map | Toggle | Off |
 | No Track Cooldown | Removes the cooldown period after tracking someone | Toggle | Off |
+| Track Reach | Allows you to track players regardless of how far they are on the map | Toggle | Off |
 
 #### Engineer
 
@@ -109,8 +102,14 @@ MalumMenu's ESP cheats are completely client-side, and thus undetectable by anti
 |------------|-------------|------|----|
 | Endless Battery | The battery on your vitals panel will never run out | Toggle | Off |
 | No Vitals Cooldown | Removes the cooldown period after closing vitals panel  | Toggle | Off |
+
+#### Detective
+
+| Cheat | Description | Type | Default|
+|------------|-------------|------|--------|
+| Interrogate Reach | Allows you to interrogate players regardless of how far they are on the map | Toggle | Off |
     
-## 🚀 Ship
+## Ship 🚀
 
 | Cheat | Description | Type | Default |
 |------------|-------------|------|----|
@@ -147,7 +146,7 @@ Moreover, different sabotages can be enabled at the same time, and they even wor
 | Kick All from Vents | Forcefully kicks all players from vents | Button |
 | Walk in Vents | Allows you to move and interact with the game even though you are inside of a vent<br>This gives you a sort of invisibility until you disable the setting and leave the vent<br>(*Some activites such as killing will forcefully make you visible again*) | Toggle | Off
 
-## 💬 Chat
+## Chat 💬
 
 | Cheat | Description | Type | Default|
 |------------|-------------|------|--------|
@@ -163,7 +162,7 @@ Moreover, different sabotages can be enabled at the same time, and they even wor
 | Allow longer messages | Increase character limit in message from 100 to 120 | Toggle | Off |
 | Unlock Clipboard | Allow Copy & Paste in the chat | Toggle | Off |
 
-## 📽️ Animations
+## Animations 📽️
 
 | Cheat | Description | Type | Default|
 |------------|-------------|------|--------|
@@ -179,7 +178,7 @@ Moreover, different sabotages can be enabled at the same time, and they even wor
 |------------|-------------|------|--------|
 | Moonwalk | Toggle client-sided moonwalk animation | Toggle | Off |
 
-## 🔐 Host-Only
+## Host-Only 🔐
 
 | Cheat | Description | Type | Default|
 |------------|-------------|------|--------|
@@ -215,7 +214,7 @@ Moreover, different sabotages can be enabled at the same time, and they even wor
 | Vote Immune | Prevent yourself from being voted out | Toggle | Off |
 | Eject Player | Select a player to be ejected, this player will be voted out. | Menu |
 
-## 💤 Passive
+## Passive 💤
 
 These cheats are constantly running in the background and **cannot be disabled to avoid problems.**
 
@@ -227,7 +226,7 @@ These cheats are constantly running in the background and **cannot be disabled t
 | Copy Lobby Code on Disconnect | Copies the lobby code to clipboard when you disconnect (including being kicked) | Toggle | Off |
 | Spoof Date to April 1st | Forces the april fools update | Toggle | Off |
 
-## 💿 Modes
+## Modes 💿
 
 | Cheat | Description | Type | Default|
 |------------|-------------|------|--------|
@@ -235,7 +234,7 @@ These cheats are constantly running in the background and **cannot be disabled t
 | Stealth Mode | Minimize risk of being kicked by anticheat | Toggle | Off |
 | Panic Mode | Kill HyperMenu and restore normal Among Us GUI | Button |
 
-## 📃 Config
+## Config 📃
 
 | Cheat | Description | Type | Default|
 |------------|-------------|------|--------|
@@ -243,7 +242,7 @@ These cheats are constantly running in the background and **cannot be disabled t
 | Save to Profile | Save HyperMenu profile | Button |
 | Load from Profile | Load HyperMenu Profile | Button |
 
-## ⚙️ Settings
+## Settings ⚙️
 
 #### GUI Settings
 
