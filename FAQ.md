@@ -4,7 +4,7 @@ Click to expand each topic
 
 <summary><h2>❗ I'm having issues installing HyperMenu</h2></summary>
 
-First of all, make sure you are running the most recent version of Among Us (`17.2.1` / `2026.2.24`) with the most recent version of HyperMenu (`v2.0.0`).
+First of all, make sure you are running the most recent version of Among Us (`2026.3.31`) with the most recent version of HyperMenu (`v4.0.0`).
 
 Also, check if your platform is officially supported:
 
